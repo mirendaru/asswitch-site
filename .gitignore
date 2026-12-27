@@ -1,3 +1,11 @@
 
 # claude code local tooling
 .claude/
+
+# macOS
+.DS_Store
+
+# 本地素材，不进仓库
+Asswitch.sketch
+IV ALLOFUS/
+Should be used/

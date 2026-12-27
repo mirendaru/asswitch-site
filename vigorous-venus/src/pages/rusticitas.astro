@@ -30,6 +30,13 @@ const rotations = shuffled.map((p) => ((Math.abs(hash(p.src)) % 7) - 3));
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<title>RUSTICITAS ANIMI ET NUDA ORATIO — {SITE_TITLE}</title>
 		<meta name="description" content="Photographs, in the spirit of lo-fi. All shot on iPhone 7 Plus." />
+		<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+		<meta property="og:title" content={`RUSTICITAS ANIMI ET NUDA ORATIO — ${SITE_TITLE}`} />
+		<meta property="og:description" content="Photographs, in the spirit of lo-fi. All shot on iPhone 7 Plus." />
+		<meta property="og:image" content={new URL('/images/og.jpg', Astro.site)} />
+		<meta property="twitter:card" content="summary_large_image" />
 	</head>
 	<body>
 		<a class="home-top" href="/">asswitch</a>

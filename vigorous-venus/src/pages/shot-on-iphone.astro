@@ -15,6 +15,13 @@ const series = [
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<title>shot on iPhone — {SITE_TITLE}</title>
 		<meta name="description" content="Photographs, filed by the phone that took them." />
+		<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+		<meta property="og:title" content={`shot on iPhone — ${SITE_TITLE}`} />
+		<meta property="og:description" content="Photographs, filed by the phone that took them." />
+		<meta property="og:image" content={new URL('/images/og.jpg', Astro.site)} />
+		<meta property="twitter:card" content="summary_large_image" />
 	</head>
 	<body>
 		<a class="mark" href="/">asswitch</a>

@@ -1,12 +1,12 @@
 ---
 title: "It's Just Paper, Really"
-description: "First author: simchen. Second author: Claude."
+description: "First author: Sim Chen. Second author: Claude."
 pubDate: 'Dec 28 2026'
 author: "Sim Chen & Claude"
 section: 'human-machine'
 ---
 
-First author: simchen. Second author: Claude.
+First author: Sim Chen. Second author: Claude.
 
 I loved books as a kid, probably because there weren’t yet screens of every size flickering in front of me. The love mostly took the form of buying them. When I was in ninth grade a newsstand opened across from our place, run by the kindest person I have ever met, who let me take things now and settle up when my allowance came in. At one point I was six or seven hundred yuan in the hole, around a hundred US dollars. Looking back, magazines were really a luxury habit. All those back issues ended their days as test weights, for finding out whether the man who bought scrap paper by the kilo had an honest scale. In high school I’d order books online by the box and have them delivered to school. They didn’t have to go to the school. But when everyone else’s desk is stacked with textbooks and yours is stacked with books that will never be on any exam, it is very hard to keep the pretentious little smirk off your face.
 
@@ -44,9 +44,9 @@ An old Chinese saying promises that inside books you will find a house of gold. 
 
 **About this piece**
 
-- Topic: simchen’s idea.
-- First draft: written by Claude, from simchen’s planning notes.
-- Revisions: 3 prompts, plus simchen’s own rewriting by hand: the first two paragraphs, the bookshop section, and changes to most of what follows.
+- Topic: Sim Chen’s idea.
+- First draft: written by Claude, from Sim Chen’s planning notes.
+- Revisions: 3 prompts, plus Sim Chen’s own rewriting by hand: the first two paragraphs, the bookshop section, and changes to most of what follows.
 - Interests: Claude is developed by Anthropic, the company whose book-scanning this piece is about.
 - This piece contains AI-generated content.
 
